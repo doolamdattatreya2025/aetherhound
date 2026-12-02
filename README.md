@@ -57,6 +57,7 @@ python src/signals.py                          # check the signal generators
 python src/detector.py                         # demo: detect all five channels
 python src/attacker.py                         # demo: send a secret and read it back
 python src/dashboard.py --channel fan          # live terminal dashboard (Ctrl+C to quit)
+python src/autoencoder.py                      # learned baseline: train on normal sound, then detect
 python src/dashboard.py --bench                # check the display speed (30+ fps goal)
 python -m unittest discover -s tests -v        # run all tests
 python evaluation/run_evaluation.py --quick    # detector evaluation (fast)
@@ -84,7 +85,7 @@ To use the browser simulator, open `simulator/index.html` in a browser.
 - [x] Evaluation of detection rate and false alarms
 - [x] Attacker sender and receiver, with data rate and bit error rate
 - [x] Terminal dashboard with live spectrum waterfall and red alert banner
-- [ ] Learned baseline (autoencoder)
+- [x] Learned baseline (autoencoder, NumPy)
 - [x] Detection log files (`python src/dashboard.py --log detections.log`)
 - [ ] Hardening and evasion tests
 - [ ] Report and presentation
