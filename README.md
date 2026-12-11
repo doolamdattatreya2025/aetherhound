@@ -62,6 +62,8 @@ python src/dashboard.py --bench                # check the display speed (30+ fp
 python -m unittest discover -s tests -v        # run all tests
 python evaluation/run_evaluation.py --quick    # detector evaluation (fast)
 python evaluation/run_attacker_eval.py --quick # attacker evaluation (fast)
+python evaluation/compare_detectors.py --quick # statistical detector vs autoencoder
+python evaluation/run_hardening.py --quick     # slow-attacker test
 ```
 
 To use the browser simulator, open `simulator/index.html` in a browser.
@@ -87,8 +89,9 @@ To use the browser simulator, open `simulator/index.html` in a browser.
 - [x] Terminal dashboard with live spectrum waterfall and red alert banner
 - [x] Learned baseline (autoencoder, NumPy)
 - [x] Detection log files (`python src/dashboard.py --log detections.log`)
-- [ ] Hardening and evasion tests
-- [ ] Report and presentation
+- [x] Hardening test: slow attacker (disk channel partly evades at 4x slower)
+- [x] Report (`docs/report.md`, `docs/report-part2.md`) and viva notes
+- [ ] Presentation
 
 ## Simulation note
 
